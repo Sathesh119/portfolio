@@ -11,7 +11,7 @@ const skillCategories = [
   {
     icon: Shield,
     title: "Security & Compliance",
-    skills: ["WAF", "Shield", "KMS", "Certificate Manager", "Secrets Manager", "GuardDuty", "Inspector", "ISO 27001", "PCI DSS"],
+    skills: ["ISO 27001", "PCI DSS", "SAR-DL", "SOC-2","WAF", "Shield", "KMS", "Certificate Manager", "Secrets Manager", "GuardDuty", "Inspector"],
   },
   {
     icon: Container,

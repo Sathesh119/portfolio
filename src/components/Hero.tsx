@@ -21,7 +21,6 @@ const Hero = () => {
           <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in" style={{ animationDelay: "0.1s" }}>
             <span className="text-foreground">Sathesh Kumar</span>
             <br />
-            <span className="text-primary">S</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 animate-fade-in" style={{ animationDelay: "0.2s" }}>
@@ -49,7 +48,7 @@ const Hero = () => {
           
           <div className="flex gap-4 justify-center animate-fade-in" style={{ animationDelay: "0.4s" }}>
             <a 
-              href="https://github.com" 
+              href="https://github.com/satheshsoundararajan-jpg" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
@@ -57,7 +56,7 @@ const Hero = () => {
               <Github className="h-5 w-5" />
             </a>
             <a 
-              href="https://linkedin.com" 
+              href="https://www.linkedin.com/in/sathesh-soundararajan-534198290/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-card border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
