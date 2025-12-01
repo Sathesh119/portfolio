@@ -15,7 +15,7 @@ const Certifications = () => {
             <div className="flex flex-col md:flex-row items-start md:items-center gap-6">
               <div className="p-4 rounded-lg bg-primary/10 border border-primary/20 shrink-0">
                 {/* <Award className="h-12 w-12 text-primary" /> */}
-                <img src="/public/AWS_CERTIFICATE.png" alt="certificate" className="h-12 w-12"/>
+                <img src="/AWS_CERTIFICATE.png" alt="certificate" className="h-12 w-12"/>
               </div>
               
               <div className="flex-1">
